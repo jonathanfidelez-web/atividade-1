@@ -1,0 +1,22 @@
+body {
+background-color: #bdb2b2; /* cinza-claro */
+margin: 0;
+padding: 20px;
+font-family: Arial, sans-serif; /* fonte padrão do site */
+}
+
+
+/* Título h1 com cor azul */
+h1 {
+color: blue;
+font-size: 2rem;
+margin-bottom: 1rem;
+}
+
+
+/* Parágrafos com fonte Arial (especificado novamente para reforçar) */
+main p {
+font-family: Arial, sans-serif;
+line-height: 1.6;
+margin: 0 0 1rem 0;
+}
